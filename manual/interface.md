@@ -20,7 +20,7 @@ interface = surface_identify(atoms=file_path,
                              cutoff_O_H=1.2, 
                              cutoff_O_M=2.8,
                              )
-idxs_surface = interface.surface_species()
+idxs_surface = interface.surface_species(lattice_cn_MO=6)
 ```
 And to get the indices of these atoms,
 ```python
